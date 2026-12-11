@@ -3,5 +3,5 @@ name: onyxia
 version: 1.0.0
 dependencies:
   - name: onyxia
-    version: 12.1.2
+    version: 12.2.0
     repository: https://inseefrlab.github.io/onyxia/
